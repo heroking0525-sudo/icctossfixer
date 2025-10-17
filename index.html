@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>𝗜𝗖𝗖 𝗧𝗢𝗦𝗦 𝗙𝗜𝗫𝗘𝗥™</title>
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #120318, #1a032d, #0d1b2a);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    /* ===== GLOW BACKGROUND ===== */
+    .glow {
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: 0.5;
+      z-index: -1;
+      animation: float 6s ease-in-out infinite alternate;
+    }
+
+    .glow:nth-child(1) {
+      background: #ff00ff;
+      top: 10%;
+      left: 10%;
+    }
+
+    .glow:nth-child(2) {
+      background: #00f5ff;
+      bottom: 10%;
+      right: 15%;
+      animation-delay: 3s;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-25px); }
+    }
+
+    /* ===== CARD ===== */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 45px 30px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 8px 35px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 45px rgba(255, 0, 255, 0.3);
+    }
+
+    /* ===== TITLE ===== */
+    .title {
+      font-size: 2rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ff00ff, #00f5ff, #ff008c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 15px rgba(255, 0, 200, 0.3);
+      margin-bottom: 12px;
+    }
+
+    .subscribers {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #d7d9ff;
+      margin-bottom: 15px;
+    }
+
+    /* ===== DESCRIPTION ===== */
+    .desc {
+      font-size: 0.95rem;
+      color: #f3f4ff;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .highlight {
+      color: #ff66ff;
+      font-weight: 600;
+    }
+
+    .footer {
+      color: #a8b2c8;
+      font-size: 0.9rem;
+      margin: 18px 0 10px;
+      letter-spacing: 0.4px;
+    }
+
+    /* ===== BUTTON ===== */
+    .btn {
+      background: linear-gradient(90deg, #ff00ff, #00f5ff);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 700;
+      padding: 12px 32px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 4px 25px rgba(255, 0, 255, 0.25);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #00f5ff, #ff00ff);
+      box-shadow: 0 8px 35px rgba(255, 0, 255, 0.4);
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="glow"></div>
+
+  <div class="card">
+    <h1 class="title">𝗜𝗖𝗖 𝗧𝗢𝗦𝗦 𝗙𝗜𝗫𝗘𝗥™</h1>
+    <p class="subscribers">43,533 subscribers</p>
+
+    <p class="desc">✨ ＩＣＣ ＴＯＳＳ ＦＩＸ𝗘𝗥™ ❤️‍🩹✨</p>
+    <p class="desc">OWNER 👉 <span class="highlight">@MALIK_BHAI5</span></p>
+    <p class="footer">ＯＲＩＧＩＮＡＬ ＬＩＮＫ 👇✨</p>
+
+    <button class="btn" onclick="joinChannel()">Join [𝗜𝗖𝗖 𝗧𝗢𝗦𝗦 𝗙𝗜𝗫𝗘𝗥™] Channel</button>
+  </div>
+
+  <script>
+    function joinChannel() {
+      window.open("https://t.me/+n_zrv-E1IVQzODhl", "_blank");
+    }
+  </script>
+</body>
+</html>
